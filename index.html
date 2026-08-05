@@ -6,7 +6,7 @@
     <title>Meu blog de GTA 6</title>
     <style>
         header{
-            background-color: #ff007f; /* Rosa neon tema GTA 6 */
+            background-color: #ff007f;
             color: white;
             text-align: center;
             max-width: 800px;
@@ -14,14 +14,37 @@
             padding: 16px;
         }
         main{
-            background-color: #121214; /* Fundo escuro tema GTA 6 */
+            background-color: #121214; 
             color: white;
             margin: 0 auto;
             padding: 16px;
+            max-width: 800px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
         } 
         img{
-            width:1100px;
-            height:800px;
+            width: 100%;
+            height: auto; 
+        }
+        article{
+            display: flex; 
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            border: 1px solid black;
+            margin: 10px;
+            gap: 10px;
+            padding: 16px;
+            flex: 1 1 300px; 
+            max-width: 350px;
+        }
+        .artigo-autor{
+            font-weight: bold;
+        }
+        footer{
+            text-align: center;
         }
     </style>
 </head>
@@ -36,75 +59,32 @@
             <img src="gta6.png">
             <div>
                 <h2>Minha primeira postagem sobre GTA 6 da atualidade</h2>
-                <p>Por: André Vitor</p>
-                <p>Bem vindo ao meu blog, vou compartilhar conhecimentos que eu tenho sobre o mundo do GTA 6
-                </p>
-                <button>😍​<span>0</span></button>
-                <button>🙄​<span>0</span></button>
+                <p class="artigo-autor">Por: André Vitor</p>
+                <p>Bem vindo ao meu blog, vou compartilhar conhecimentos que eu tenho sobre o mundo do GTA 6</p>
+                <button>😍<span>0</span></button>
+                <button>🙄<span>0</span></button>
             </div>
-
         </article>
 
-                <article>
+        <article>
             <img src="gta6(5).png">
             <div>
                 <h2>postagem (bonus) sobre GTA 6 da atualidade</h2>
-                <p>Por: André Vitor</p>
-                <p>Gta6 será lançado ao final do ano de 2026 
-                </p>
-                <button>😍​<span>0</span></button>
-                <button>🙄​<span>0</span></button>
+                <p class="artigo-autor">Por: André Vitor</p>
+                <p>Gta6 será lançado ao final do ano de 2026</p>
+                <button>😍<span>0</span></button>
+                <button>🙄<span>0</span></button>
             </div>
         </article>
-    </main>
 
-    <footer>
-
-    </footer>
-</body>
-</html><!DOCTYPE html>
-<html lang="pt-br">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Meu blog de GTA 6</title>
-    <style>
-        header{
-            background-color: #ff007f; /* Rosa neon tema GTA 6 */
-            color: white;
-            text-align: center;
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 16px;
-        }
-        main{
-            background-color: #121214; /* Fundo escuro tema GTA 6 */
-            color: white;
-            margin: 0 auto;
-            padding: 16px;
-        } 
-        img{
-            width:1100px;
-            height:800px;
-        }
-    </style>
-</head>
-<body>
-    <header>
-        <h1>Meu blog de GTA 6</h1>
-        <p>Vou compartilhar um pouco sobre meu conhecimento sobre o GTA 6</p>
-    </header>
-
-    <main>
         <article>
             <img src="gta6(2).png">
             <div>
                 <h2>Minha segunda postagem sobre GTA 6 da atualidade</h2>
-                <p>Por: André Vitor</p>
-                <p>GTA6 está preste a ser lançado, fãs esperam por um novo trailer
-                </p>
-                <button>😍​<span>0</span></button>
-                <button>🙄​<span>0</span></button>
+                <p class="artigo-autor">Por: André Vitor</p>
+                <p>GTA6 está preste a ser lançado, fãs esperam por um novo trailer</p>
+                <button>😍<span>0</span></button>
+                <button>🙄<span>0</span></button>
             </div>
         </article>
 
@@ -112,11 +92,10 @@
             <img src="gta6(3).png">
             <div>
                 <h2>Minha terceira postagem sobre GTA 6 da atualidade</h2>
-                <p>Por: André Vitor</p>
-                <p>GTA6 terá um "instagram" embutido dentro do jogo
-                </p>
-                <button>😍​<span>0</span></button>
-                <button>🙄​<span>0</span></button>
+                <p class="artigo-autor">Por: André Vitor</p>
+                <p>GTA6 terá um "instagram" embutido dentro do jogo</p>
+                <button>😍<span>0</span></button>
+                <button>🙄<span>0</span></button>
             </div>
         </article>
 
@@ -124,17 +103,38 @@
             <img src="gta6(4).png">
             <div>
                 <h2>Minha quarta postagem sobre GTA 6 da atualidade</h2>
-                <p>Por: André Vitor</p>
-                <p>GTA6 ja fez US$ 260 milhões até agora, apontando um faturamento total entre US$ 3,25 bilhões e US$ 5,2 bilhões na semana de lançamento
-                </p>
-                <button>😍​<span>0</span></button>
-                <button>🙄​<span>0</span></button>
+                <p class="artigo-autor">Por: André Vitor</p>
+                <p>GTA6 ja fez US$ 260 milhões até agora, apontando um faturamento total entre US$ 3,25 bilhões e US$ 5,2 bilhões na semana de lançamento</p>
+                <button>😍<span>0</span></button>
+                <button>🙄<span>0</span></button>
             </div>
         </article>
     </main>
 
     <footer>
-<p><strong> todos direitos reservados ao autor do site</strong></p>
+        <p><strong> todos direitos reservados ao autor do site</strong></p>
     </footer>
+
+    <script>
+        const botoes = document.querySelectorAll("button");
+
+        botoes.forEach(function (botao) {
+            let curtiu = false;
+            botao.addEventListener("click", botaoClicado);
+
+            function botaoClicado() {
+                console.log("fui clicado");
+                let texto = botao.querySelector("span");
+
+                if (curtiu === false) {
+                    texto.textContent = Number(texto.textContent) + 1;
+                    curtiu = true;
+                } else {
+                    texto.textContent = Number(texto.textContent) - 1;
+                    curtiu = false;
+                }
+            }
+        });
+    </script>
 </body>
 </html>
